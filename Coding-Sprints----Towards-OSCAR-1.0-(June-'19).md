@@ -13,3 +13,5 @@
 * extend Julia's "map" function to our matrix types
 * graphical visualisation abstract/generic/concrete type hierarchy
 * allow use of julia's RNG interface
+* Galois groups
+* Interface to imaginary quadratic class groups in Antic C library
