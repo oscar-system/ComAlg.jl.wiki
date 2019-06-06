@@ -4,6 +4,6 @@
 * Flint in Factory/Singular
 * BinaryBuilder for Singular.jl
 * Julia testsets
-* Group Interface and the status of groups in Oscar in general
+* Write Group Interface for the AbstractAlgebra docs
 * Defining/conformance to interfaces via test suites
 * CI and Integration tests on the middle Oscar level
