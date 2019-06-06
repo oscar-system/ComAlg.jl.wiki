@@ -20,7 +20,7 @@
 * Galois groups
 * localisations of Z, k[x]
 * natural extensions of maps: induce_map(map, structure), induce_image(map, obj): induce the map (e.g. field automorphism) to a "derived structure", eg. polynomials over fields (or matrices)
-* jupyter output: beautiful output
+* jupyter output: beautiful output, e.g. exponentiation instead of caret symbols in polynomials, when Oscar objects are printed
 * SLPoly = LazyPoly, SymbolicRing
 * algebraic extensions of function fields
 * (fractional) ideals in Z and in k[x]
