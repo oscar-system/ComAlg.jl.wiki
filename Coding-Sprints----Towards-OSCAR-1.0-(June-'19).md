@@ -7,3 +7,4 @@
 * Write Group Interface for the AbstractAlgebra docs
 * Defining/conformance to interfaces via test suites
 * CI and Integration tests on the middle Oscar level
+* Frobenius and Jordan forms for matrices
