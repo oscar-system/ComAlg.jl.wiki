@@ -10,3 +10,4 @@
 * Frobenius and Jordan forms for matrices
 * Gram Schmidt Orthogonalization
 * change_base_ring for matrices and univariate polynomials
+* extend Julia's "map" function to our matrix types
