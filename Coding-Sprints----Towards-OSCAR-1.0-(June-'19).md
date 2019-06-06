@@ -12,3 +12,4 @@
 * change_base_ring for matrices and univariate polynomials
 * extend Julia's "map" function to our matrix types
 * graphical visualisation abstract/generic/concrete type hierarchy
+* allow use of julia's RNG interface
