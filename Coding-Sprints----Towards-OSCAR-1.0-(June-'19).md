@@ -1,6 +1,3 @@
-Coding Sprints - June '19
-=========================
-
 * cleaning up our linear algebra interface
 * precompiling some functionality for standard rings, e.g. ZZ, Q, Z/pZ so they start up really fast, e.g. try this for our generic HNF code
 * module interface
