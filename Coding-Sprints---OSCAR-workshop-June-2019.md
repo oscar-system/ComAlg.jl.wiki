@@ -12,3 +12,4 @@ Coding Sprints - June '19
 * Defining/conformance to interfaces via test suites
 * CI and Integration tests on the middle Oscar level
 * In general: assuring mathematical correctness via extensive testing
+* The Singular transpiler
