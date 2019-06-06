@@ -9,3 +9,4 @@
 * CI and Integration tests on the middle Oscar level
 * Frobenius and Jordan forms for matrices
 * Gram Schmidt Orthogonalization
+* change_base_ring for matrices and univariate polynomials
