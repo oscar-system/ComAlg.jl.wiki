@@ -7,4 +7,3 @@
 * Group Interface and the status of groups in Oscar in general
 * Defining/conformance to interfaces via test suites
 * CI and Integration tests on the middle Oscar level
-* In general: assuring mathematical correctness via extensive testing
