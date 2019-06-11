@@ -25,3 +25,6 @@
 * algebraic extensions of function fields
 * (fractional) ideals in Z and in k[x]
 * Interface to imaginary quadratic class groups in Antic C library
+* Integrate Singular library caller into Singular.jl
+* Remodel GAP.jl to make `MPtr` dependent on an abstract type
+* Reenable Nemo coefficient rings in Singular.jl
